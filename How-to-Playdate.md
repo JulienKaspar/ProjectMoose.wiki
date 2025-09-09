@@ -43,23 +43,23 @@ There are a few ways to do this, both locally and global, but the easiest is the
 5. Go to a file browser find the Playdate SDK folder you from earlier and copy the path to it.
 6. Paste the path into each of the two "SDK path" settings.
 
-### Play the Game
+## Play the Game
 
 With everything set up, here's how you do.
 
-#### From VS Code
+### From VS Code
 
 Simply press F5 or press the play button at the top right of the window.
 This will compile the game and launch it via the Playdate Simulator.
 With Shift F5  you can close the Simulator again.
 The compiled game .pdx will be put into a folder like "builds" or "output" in the root of the project.
 
-#### Use the Playdate as a Controller
+### Use the Playdate as a Controller
 
 If the device is connected via cable and not locked, you can use it as a controller.
 In the Simulator menus click on:
 Device → Use Device as Controller
 
-#### Put the Game on the Playdate
+### Put the Game on the Playdate
 
 Device → Upload Game to Device
