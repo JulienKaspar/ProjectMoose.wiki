@@ -4,7 +4,7 @@ This is an overview of how to do the setup and basic use of a Playdate developme
 
 ### Helpful Links
 
-Playdate Development Manual = https://sdk.play.date/2.7.6/Inside%20Playdate.html
+Playdate Development Manual = https://sdk.play.date/2.7.6/Inside%20Playdate.html   
 Designing for the Playdate Guide = https://help.play.date/developer/designing-for-playdate/
 
 ## Dev Setup
