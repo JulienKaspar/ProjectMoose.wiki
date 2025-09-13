@@ -24,6 +24,7 @@ Kid got 3 empty claws in a row, or the patience runs out
 - [ ] Bounding boxes with parenting. Plushies can be made of 1, 2 or 3 boxes
 - [ ] Active plushie indicator (Kid pointing / plushie highlight)
 - [ ] A patience bar (The kid gives up and changes to another target if he couldn't catch it after X seconds)
+- [ ] Kid rotating when vending machine rotates
 
 ### Nice-to-haves
 - [ ] If you kick too much you draw the attention of the security guard and the kid might get caught
