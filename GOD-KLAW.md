@@ -28,3 +28,4 @@ Kid got 3 empty claws in a row, or the patience runs out
 ### Nice-to-haves
 - [ ] If you kick too much you draw the attention of the security guard and the kid might get caught
 - [ ] If the machine tilts too much it falls down and the kid get caught.
+- [ ] Soft plushies
