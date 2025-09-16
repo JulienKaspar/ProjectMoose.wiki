@@ -41,6 +41,7 @@ Kid got 3 empty claws in a row, or the patience runs out
 - [ ] use smaller selection highlight fx while toy is not rising with the claw yet
 - [ ] investigate if selection highlight can be made not blinking due to dithering being moved by one pixel
 - [ ] Add documentation for adding the toys (actually just update the TOYS_INSTRUCTION table)
+- [ ] Kick the machine (do we really want it?)
 
 ### Nice-to-haves
 - [ ] If you kick too much you draw the attention of the security guard and the kid might get caught
