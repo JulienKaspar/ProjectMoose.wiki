@@ -35,8 +35,8 @@ Kid got 3 empty claws in a row, or the patience runs out
 - [ ] fix heart breaking/fixing animation playing on top of base hearts
 - [ ] check delay of kid reactions, heart fx, game fail/success screen so all sounds are playing at good timings
 - [ ] fix borked toys by 
-      - [ ] rearranging collision shapes or remove them
-      - [ ] Make joint connect to specific point on the body
+    - [ ] rearranging collision shapes or remove them
+    - [ ] Make joint connect to specific point on the body
 - [ ] check if all correct kid voice lines play
 - [ ] use smaller selection highlight fx while toy is not rising with the claw yet
 - [ ] investigate if selection highlight can be made not blinking due to dithering being moved by one pixel
