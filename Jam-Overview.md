@@ -16,6 +16,8 @@ Kid got 3 empty claws in a row, or the patience runs out
 - Press **B**: Kick the vending machine
 
 ### TODO
+Now transitioned to [Issues section](https://github.com/JulienKaspar/ProjectMoose/issues)
+
 - [x] Claw movement
 - [x] Claw opening and closing
 - [x] Claw collision detection and snapping
